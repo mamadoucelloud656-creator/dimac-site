@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Annuaire des entreprises</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="header">
+    <div class="logo-container">
+      <img src="logo.png" alt="Logo DIMAC" class="logo">
+    </div>
+    <h1 class="animate-text">Bienvenue dans l’univers DIMAC</h1>
+  </div>   
+
+  <h2 class="dimac-subtitle">Secteurs & contacts DIMAC :</h2>
+
+  <!-- Tableau avec ID et onclick -->
+  <table id="entreprises">
+    <thead>
+      <tr>
+        <th onclick="sortTable(0)">Nom</th>
+        <th onclick="sortTable(1)">Secteur</th>
+        <th onclick="sortTable(2)">Contact</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>DIMAC Constructions</td><td>Construction & Bâtiment</td><td>contact@dimac.com</td></tr>
+      <tr><td>Ingénierie Pro-BTP</td><td>Études techniques</td><td>info@probtp.com</td></tr>
+      <tr><td>Chantiers Modernes</td><td>Gestion de projets</td><td>support@chantiersmodernes.com</td></tr>
+    </tbody>
+  </table>
+
+  <!-- Conteneur en grille pour afficher 2 colonnes -->
+  <div class="sections-grid">
+    <section class="about">
+      <h2>À propos de DIMAC</h2>
+      <p>DIMAC, une équipe d’ingénieurs en bâtiment, engagée dans la conception et la réalisation de projets modernes et durables.</p>
+    </section>
+
+    <section class="location">
+      <h2>Où nous trouver</h2>
+      <p>Conakry, Guinée</p>
+      <a href="https://maps.google.com?q=Conakry" target="_blank">Voir sur Google Maps</a>
+    </section>
+
+    <section class="services">
+      <h2>Nos services</h2>
+      <ul>
+        <li>Conception et réalisation de bâtiments</li>
+        <li>Études techniques et ingénierie BTP</li>
+        <li>Suivi et gestion de chantiers</li>
+      </ul>
+    </section>
+    
+
+    <section class="contact">
+      <h2>Contactez-nous</h2>
+      <p>Email : <a href="mailto:mamadoucelloud656@gmail.com">mamadoucelloud656@gmail.com</a></p>
+      <a href="mailto:mamadoucelloud656@gmail.com" class="btn-email">Envoyer un email</a>
+    </section>
+    
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
